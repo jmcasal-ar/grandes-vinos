@@ -1,0 +1,22 @@
+{
+  "HorizonLayout": [
+    {
+      "layout": "circleCategory"
+    },
+    {
+      "layout": "bannerSliderImage",
+      "tag": 0
+    },
+    {
+      "name": "featureProducts",
+      "image": "",
+      "layout": "twoColumn",
+      "category": 41
+    }
+  ],
+  "VerticalLayout": {
+    "name": "Recientes",
+    "layout": "twoColumn"
+  },
+  "MainColor": "#607D8B"
+}

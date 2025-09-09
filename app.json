@@ -2,7 +2,7 @@
   "expo": {
     "name": "Grandes Vinos Galicia",
     "slug": "vivasrg-mstore",
-    "version": "5.0.4",
+    "version": "5.0.5",
     "orientation": "portrait",
     "icon": "./assets/icon-srg.png",
     "splash": {
@@ -30,7 +30,7 @@
         "backgroundColor": "#FFFFFF"
       },
       "package": "com.app.vivasrgstore",
-      "versionCode": 5
+      "versionCode": 7
     },
     "extra": {
       "eas": {
@@ -38,7 +38,18 @@
       }
     },
     "plugins": [
-      "expo-font"
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 23,
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          }
+        }
+      ]
     ]
   }
 }

@@ -4,3 +4,6 @@ npm-debug.*
 .yarn/
 ios/
 android/
+
+# mac
+.DS_Store
